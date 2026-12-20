@@ -1,0 +1,4 @@
+matplotlib==3.9.1
+networkx==3.3
+z3_solver==4.13.0.0
+pygraphviz==1.14
